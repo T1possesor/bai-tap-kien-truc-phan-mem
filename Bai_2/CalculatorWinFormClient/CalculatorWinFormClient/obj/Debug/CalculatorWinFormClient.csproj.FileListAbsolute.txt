@@ -1,0 +1,9 @@
+D:\TotNghiep\test2\CalculatorWinFormClient\CalculatorWinFormClient\obj\Debug\CalculatorWinFormClient.csproj.AssemblyReference.cache
+D:\TotNghiep\test2\CalculatorWinFormClient\CalculatorWinFormClient\obj\Debug\CalculatorWinFormClient.Properties.Resources.resources
+D:\TotNghiep\test2\CalculatorWinFormClient\CalculatorWinFormClient\obj\Debug\CalculatorWinFormClient.csproj.GenerateResource.cache
+D:\TotNghiep\test2\CalculatorWinFormClient\CalculatorWinFormClient\obj\Debug\CalculatorWinFormClient.csproj.CoreCompileInputs.cache
+D:\TotNghiep\test2\CalculatorWinFormClient\CalculatorWinFormClient\bin\Debug\CalculatorWinFormClient.exe.config
+D:\TotNghiep\test2\CalculatorWinFormClient\CalculatorWinFormClient\bin\Debug\CalculatorWinFormClient.exe
+D:\TotNghiep\test2\CalculatorWinFormClient\CalculatorWinFormClient\bin\Debug\CalculatorWinFormClient.pdb
+D:\TotNghiep\test2\CalculatorWinFormClient\CalculatorWinFormClient\obj\Debug\CalculatorWinFormClient.exe
+D:\TotNghiep\test2\CalculatorWinFormClient\CalculatorWinFormClient\obj\Debug\CalculatorWinFormClient.pdb

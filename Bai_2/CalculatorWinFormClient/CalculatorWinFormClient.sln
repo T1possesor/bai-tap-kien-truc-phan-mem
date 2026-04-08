@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CalculatorWinFormClient", "CalculatorWinFormClient\CalculatorWinFormClient.csproj", "{37BE8608-7440-4C15-9E7B-CA46DEB5691B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{37BE8608-7440-4C15-9E7B-CA46DEB5691B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{37BE8608-7440-4C15-9E7B-CA46DEB5691B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{37BE8608-7440-4C15-9E7B-CA46DEB5691B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{37BE8608-7440-4C15-9E7B-CA46DEB5691B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5B3D30F1-FEA0-4C43-9425-3B720CD9DFA3}
+	EndGlobalSection
+EndGlobal
